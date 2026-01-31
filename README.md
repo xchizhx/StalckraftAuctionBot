@@ -1,1 +1,1 @@
-# Stalckraft-uctionBot
+# StalckraftAuctionBot
